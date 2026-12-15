@@ -8,10 +8,10 @@
 
 ## Contents
 
-- [AI Agents & RTL](#ai-agents-rtl)
-- [Fonts & Typography](#fonts-typography)
-- [Date & Calendar (Jalali)](#date-calendar-jalali)
-- [Text & NLP](#text-nlp)
+- [AI Agents & RTL](#ai-agents--rtl)
+- [Fonts & Typography](#fonts--typography)
+- [Date & Calendar (Jalali)](#date--calendar-jalali)
+- [Text & NLP](#text--nlp)
 - [Telegram Bots](#telegram-bots)
 - [WordPress](#wordpress)
 - [Datasets](#datasets)
@@ -66,9 +66,9 @@ _متن و پردازش زبان طبیعی_
 
 _ربات‌های تلگرام_
 
-- [telegram-bot (FA/EN admin panel)](https://github.com/developerAmira/telegram-bot) - Bilingual (FA/EN) Telegram bot admin panel on Cloudflare Workers + KV + Hono + Tailwind.
 - [News-Channel-Bot](https://github.com/mohsen-niksirat/News-Channel-Bot) - Turn RSS news feeds into AI-written Persian posts for your Telegram channel, with a review queue.
 - [poembot](https://github.com/ixabolfazl/poembot) - Automatically fetches and shares Persian poems from Ganjoor to a Telegram channel.
+- [telegram-bot (FA/EN admin panel)](https://github.com/developerAmira/telegram-bot) - Bilingual (FA/EN) Telegram bot admin panel on Cloudflare Workers + KV + Hono + Tailwind.
 - [Telegram-Persian-Calendar-Picker](https://github.com/CS-Astronaut/Telegram-Persian-Calendar-Picker) - Telegram bot component for Jalali calendar date selection, with holiday indicators and month navigation.
 
 ## WordPress
@@ -84,11 +84,11 @@ _وردپرس_
 
 _داده‌مجموعه‌ها_
 
-- [awesome-iran-opendata](https://github.com/alirezach/awesome-iran-opendata) - Websites that share data and datasets about Iran, for journalists and researchers.
 - [awesome-Iran-datasets](https://github.com/MEgooneh/awesome-Iran-datasets) - Iranian/Persian datasets — دیتاست‌های فارسی و ایرانی.
+- [awesome-iran-opendata](https://github.com/alirezach/awesome-iran-opendata) - Websites that share data and datasets about Iran, for journalists and researchers.
 - [iran-market-data](https://github.com/Beig-Rules/iran-market-data) - Daily open dataset of Iran car reference prices (JSON + CSV), updated every day.
-- [PersianQA](https://github.com/sajjjadayobi/PersianQA) - Persian (Farsi) question-answering dataset, with models.
 - [Persian-Swear-Words](https://github.com/amirshnll/Persian-Swear-Words) - Persian swear-word dataset you can use in production to filter unwanted content.
+- [PersianQA](https://github.com/sajjjadayobi/PersianQA) - Persian (Farsi) question-answering dataset, with models.
 
 ## Learning Resources
 
@@ -108,3 +108,9 @@ Found a great Persian/Farsi dev tool that belongs here? Please read [CONTRIBUTIN
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work. See [LICENSE](LICENSE).
+
+---
+
+© 2026 [Beig-Rules](https://github.com/Beig-Rules) — follow for more Persian/RTL and local-first tools ⭐
+
+ساخته‌شده توسط [Beig-Rules](https://github.com/Beig-Rules) — برای ابزارهای بیشتر فارسی/راست‌به‌چپ و محلی‌محور، در GitHub دنبال کنید ⭐
