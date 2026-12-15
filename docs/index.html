@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Persian Dev Tools — ابزارهای فارسی توسعه</title>
+<meta name="description" content="فهرست گزیده‌ی ابزارهای توسعه برای فارسی‌زبان‌ها: راست‌به‌چپ، تقویم جلالی، فونت، پردازش زبان، ربات تلگرام، وردپرس و داده‌مجموعه.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<style>
+*{box-sizing:border-box}:root{--bg:#0b0f14;--surface:#121922;--surface2:#182231;--text:#eef3f8;--muted:#9fb0c3;--accent:#2dd4bf;--accent2:#f59e0b;--border:#24344a}
+body{margin:0;background:radial-gradient(1000px 500px at 80% -10%,#123a3a 0,transparent 60%),radial-gradient(800px 400px at 10% 0,#2a2110 0,transparent 55%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,system-ui,sans-serif;line-height:1.9}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
+header{text-align:center;padding:64px 20px 28px}
+.badge{display:inline-block;border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:2px 14px;color:var(--muted);font-size:.9rem}
+h1{font-size:clamp(1.9rem,5vw,3.2rem);margin:14px 0 6px;line-height:1.4}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);max-width:720px;margin:0 auto}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:8px 20px}.stat b{color:var(--accent);font-size:1.3rem;display:block;line-height:1.4}
+.search{position:sticky;top:12px;z-index:5;background:rgba(11,15,20,.88);backdrop-filter:blur(8px);border:1px solid var(--border);border-radius:16px;padding:12px;margin:18px 0}
+.search input{width:100%;background:var(--surface2);border:1px solid var(--border);border-radius:10px;color:var(--text);font:inherit;padding:10px 14px}
+.search input:focus{outline:2px solid var(--accent)}
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px 0 6px}
+nav a{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:2px 14px;color:var(--text);font-size:.92rem}
+.cat{margin-top:42px}h2{font-size:1.45rem;border-bottom:1px solid var(--border);padding-bottom:8px}
+.en-title{color:var(--muted);font-size:.95rem;font-weight:400}.count{background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:0 10px;font-size:.85rem;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;position:relative}
+.card:hover{border-color:var(--accent)}
+.card-name{font-weight:700;font-size:1.08rem}
+.stars{position:absolute;inset-inline-end:14px;top:16px;color:var(--accent2);font-size:.9rem}
+.card p{margin:6px 0;color:var(--text)}.card .en{color:var(--muted);font-size:.9rem;text-align:left;line-height:1.6}
+code{color:var(--muted);font-size:.82rem;direction:ltr;unicode-bidi:embed}
+.hidden{display:none!important}
+#noresult{text-align:center;color:var(--muted);padding:32px}
+footer{text-align:center;color:var(--muted);margin-top:56px;border-top:1px solid var(--border);padding-top:22px}
+.btn{display:inline-block;background:var(--accent);color:#04211c;font-weight:700;border-radius:12px;padding:8px 22px;margin:6px}
+.btn.alt{background:var(--surface2);color:var(--text);border:1px solid var(--border)}
+</style>
+</head>
+<body>
+<header>
+<span class="badge">★ Awesome List · CC0</span>
+<h1>ابزارهای فارسی <span class="grad">توسعه</span></h1>
+<p class="sub">فهرستی گزیده از ابزارهای توسعه برای فارسی‌زبان‌ها؛ از راست‌به‌چپ و تقویم جلالی تا فونت، پردازش زبان طبیعی، ربات تلگرام، وردپرس، داده‌مجموعه و منابع یادگیری. همه‌ی ورودی‌ها هنگام انتشار با GitHub API بررسی شده‌اند.</p>
+<p class="sub" dir="ltr">A curated list of Persian / Farsi developer tools — RTL, Jalali calendars, fonts, NLP, Telegram bots, WordPress, datasets, and learning resources.</p>
+<div class="stats"><div class="stat"><b>40</b>ابزار بررسی‌شده</div><div class="stat"><b>8</b>دسته‌بندی</div><div class="stat"><b>CC0</b>مجوز فهرست</div></div>
+<a class="btn" href="https://github.com/Beig-Rules/awesome-persian-dev-tools">⭐ ستاره در GitHub</a>
+<a class="btn alt" href="https://github.com/Beig-Rules/awesome-persian-dev-tools/blob/main/CONTRIBUTING.md">مشارکت در فهرست</a>
+</header>
+<div class="wrap">
+<div class="search"><input id="q" type="search" placeholder="🔍 جست‌وجو در ابزارها… مثلاً: جلالی، فونت، hazm، تلگرام" aria-label="جست‌وجو"></div>
+<nav><a href="#ai-agents-rtl">🤖 عامل‌های هوش مصنوعی و راست‌به‌چپ</a><a href="#fonts-typography">✒️ فونت و تایپوگرافی</a><a href="#date-calendar-jalali">📅 تاریخ و تقویم جلالی</a><a href="#text-nlp">🧠 متن و پردازش زبان طبیعی</a><a href="#telegram-bots">✈️ ربات‌های تلگرام</a><a href="#wordpress">🌐 وردپرس</a><a href="#datasets">🗄️ داده‌مجموعه‌ها</a><a href="#learning-resources">📚 منابع یادگیری</a></nav>
+<section id="ai-agents-rtl" class="cat"><h2>🤖 عامل‌های هوش مصنوعی و راست‌به‌چپ <span class="en-title" dir="ltr">AI Agents &amp; RTL</span> <span class="count">6</span></h2><div class="grid"><article class="card" data-search="antigravity-rtl mmnaderi/antigravity-rtl smart rtl ui patcher for antigravity &amp; antigravity ide with persian, arabic, and hebrew typography support. وصله‌ی هوشمند راست‌به‌چپ برای antigravity با پشتیبانی تایپوگرافی فارسی، عربی و عبری. ai agents &amp; rtl عامل‌های هوش مصنوعی و راست‌به‌چپ">
+<a class="card-name" href="https://github.com/mmnaderi/antigravity-rtl" target="_blank" rel="noopener">antigravity-rtl</a>
+<span class="stars" title="GitHub stars at launch">★ 452</span>
+<p>وصله‌ی هوشمند راست‌به‌چپ برای Antigravity با پشتیبانی تایپوگرافی فارسی، عربی و عبری.</p>
+<p class="en" dir="ltr">Smart RTL UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography support.</p>
+<code dir="ltr">mmnaderi/antigravity-rtl</code>
+</article><article class="card" data-search="fa-rtl-tools beig-rules/fa-rtl-tools zero-dependency persian / rtl utilities for javascript and python: digits, jalali calendar, number-to-words, and bidi safety. ابزارهای فارسی و راست‌به‌چپ بدون وابستگی برای جاوااسکریپت و پایتون: ارقام، تقویم جلالی، عدد به حروف و ایمنی دوسویه. ai agents &amp; rtl عامل‌های هوش مصنوعی و راست‌به‌چپ">
+<a class="card-name" href="https://github.com/Beig-Rules/fa-rtl-tools" target="_blank" rel="noopener">fa-rtl-tools</a>
+<span class="stars" title="GitHub stars at launch">★ 0</span>
+<p>ابزارهای فارسی و راست‌به‌چپ بدون وابستگی برای جاوااسکریپت و پایتون: ارقام، تقویم جلالی، عدد به حروف و ایمنی دوسویه.</p>
+<p class="en" dir="ltr">Zero-dependency Persian / RTL utilities for JavaScript and Python: digits, Jalali calendar, number-to-words, and bidi safety.</p>
+<code dir="ltr">Beig-Rules/fa-rtl-tools</code>
+</article><article class="card" data-search="iran-mcp sepehr071/iran-mcp mcp servers that give ai agents access to the iranian web (digikala, torob, divar, snappfood, and more). سرورهای mcp برای دسترسی عامل‌های هوش مصنوعی به وب ایران؛ از دیجی‌کالا و ترب تا دیوار و اسنپ‌فود. ai agents &amp; rtl عامل‌های هوش مصنوعی و راست‌به‌چپ">
+<a class="card-name" href="https://github.com/sepehr071/iran-mcp" target="_blank" rel="noopener">iran-mcp</a>
+<span class="stars" title="GitHub stars at launch">★ 326</span>
+<p>سرورهای MCP برای دسترسی عامل‌های هوش مصنوعی به وب ایران؛ از دیجی‌کالا و ترب تا دیوار و اسنپ‌فود.</p>
+<p class="en" dir="ltr">MCP servers that give AI agents access to the Iranian web (Digikala, Torob, Divar, Snappfood, and more).</p>
+<code dir="ltr">sepehr071/iran-mcp</code>
+</article><article class="card" data-search="persian-writing ali2000hos/persian-writing professional persian (farsi) writing and rtl documents skill for any ai assistant. مهارت نگارش حرفه‌ای فارسی و اسناد راست‌به‌چپ برای هر دستیار هوش مصنوعی. ai agents &amp; rtl عامل‌های هوش مصنوعی و راست‌به‌چپ">
+<a class="card-name" href="https://github.com/ali2000hos/persian-writing" target="_blank" rel="noopener">persian-writing</a>
+<span class="stars" title="GitHub stars at launch">★ 456</span>
+<p>مهارت نگارش حرفه‌ای فارسی و اسناد راست‌به‌چپ برای هر دستیار هوش مصنوعی.</p>
+<p class="en" dir="ltr">Professional Persian (Farsi) writing and RTL documents skill for any AI assistant.</p>
+<code dir="ltr">ali2000hos/persian-writing</code>
+</article><article class="card" data-search="rtl-for-vs-code-agents guyronnen/rtl-for-vs-code-agents native-like rtl support for vs code ai agents (e.g. github copilot) with proper ltr code-block formatting. پشتیبانی بومی‌نما از راست‌به‌چپ برای عامل‌های هوش مصنوعی vs code با قالب‌بندی درست بلوک‌های کد. ai agents &amp; rtl عامل‌های هوش مصنوعی و راست‌به‌چپ">
+<a class="card-name" href="https://github.com/GuyRonnen/rtl-for-vs-code-agents" target="_blank" rel="noopener">rtl-for-vs-code-agents</a>
+<span class="stars" title="GitHub stars at launch">★ 125</span>
+<p>پشتیبانی بومی‌نما از راست‌به‌چپ برای عامل‌های هوش مصنوعی VS Code با قالب‌بندی درست بلوک‌های کد.</p>
+<p class="en" dir="ltr">Native-like RTL support for VS Code AI agents (e.g. GitHub Copilot) with proper LTR code-block formatting.</p>
+<code dir="ltr">GuyRonnen/rtl-for-vs-code-agents</code>
+</article><article class="card" data-search="rtlterminal mirbehnam/rtlterminal open-source windows terminal alternative built on conpty, made for ai agents and rtl text. ترمینال متن‌باز جایگزین windows terminal بر پایه‌ی conpty، ساخته‌شده برای عامل‌های هوش مصنوعی و متن راست‌به‌چپ. ai agents &amp; rtl عامل‌های هوش مصنوعی و راست‌به‌چپ">
+<a class="card-name" href="https://github.com/mirbehnam/RtlTerminal" target="_blank" rel="noopener">RtlTerminal</a>
+<span class="stars" title="GitHub stars at launch">★ 108</span>
+<p>ترمینال متن‌باز جایگزین Windows Terminal بر پایه‌ی ConPTY، ساخته‌شده برای عامل‌های هوش مصنوعی و متن راست‌به‌چپ.</p>
+<p class="en" dir="ltr">Open-source Windows Terminal alternative built on ConPTY, made for AI agents and RTL text.</p>
+<code dir="ltr">mirbehnam/RtlTerminal</code>
+</article></div></section><section id="fonts-typography" class="cat"><h2>✒️ فونت و تایپوگرافی <span class="en-title" dir="ltr">Fonts &amp; Typography</span> <span class="count">5</span></h2><div class="grid"><article class="card" data-search="dastkhat dastyar-io/dastkhat-font free, open persian and latin ui font with geometric dots; 9 weights plus variable, mono, and arabic versions. فونت آزاد و متن‌باز فارسی و لاتین برای رابط کاربری؛ ۹ وزن به‌همراه نسخه‌های متغیر، مونو و عربی. fonts &amp; typography فونت و تایپوگرافی">
+<a class="card-name" href="https://github.com/dastyar-io/dastkhat-font" target="_blank" rel="noopener">Dastkhat</a>
+<span class="stars" title="GitHub stars at launch">★ 309</span>
+<p>فونت آزاد و متن‌باز فارسی و لاتین برای رابط کاربری؛ ۹ وزن به‌همراه نسخه‌های متغیر، مونو و عربی.</p>
+<p class="en" dir="ltr">Free, open Persian and Latin UI font with geometric dots; 9 weights plus variable, Mono, and Arabic versions.</p>
+<code dir="ltr">dastyar-io/dastkhat-font</code>
+</article><article class="card" data-search="estedad aminabedi68/estedad sans-serif arabic–latin text typeface covering persian script. تایپ‌فیس بدون‌سریف عربی–لاتین با پوشش خط فارسی. fonts &amp; typography فونت و تایپوگرافی">
+<a class="card-name" href="https://github.com/aminabedi68/Estedad" target="_blank" rel="noopener">Estedad</a>
+<span class="stars" title="GitHub stars at launch">★ 452</span>
+<p>تایپ‌فیس بدون‌سریف عربی–لاتین با پوشش خط فارسی.</p>
+<p class="en" dir="ltr">Sans-serif Arabic–Latin text typeface covering Persian script.</p>
+<code dir="ltr">aminabedi68/Estedad</code>
+</article><article class="card" data-search="persian-fonts-linux fzerorubigd/persian-fonts-linux persian fonts installer for linux. نصب‌کننده‌ی فونت‌های فارسی برای لینوکس. fonts &amp; typography فونت و تایپوگرافی">
+<a class="card-name" href="https://github.com/fzerorubigd/persian-fonts-linux" target="_blank" rel="noopener">persian-fonts-linux</a>
+<span class="stars" title="GitHub stars at launch">★ 289</span>
+<p>نصب‌کننده‌ی فونت‌های فارسی برای لینوکس.</p>
+<p class="en" dir="ltr">Persian fonts installer for Linux.</p>
+<code dir="ltr">fzerorubigd/persian-fonts-linux</code>
+</article><article class="card" data-search="sahel rastikerdar/sahel-font a persian (farsi) font — فونت فارسی ساحل. فونت فارسی ساحل. fonts &amp; typography فونت و تایپوگرافی">
+<a class="card-name" href="https://github.com/rastikerdar/sahel-font" target="_blank" rel="noopener">Sahel</a>
+<span class="stars" title="GitHub stars at launch">★ 387</span>
+<p>فونت فارسی ساحل.</p>
+<p class="en" dir="ltr">A Persian (Farsi) font — فونت فارسی ساحل.</p>
+<code dir="ltr">rastikerdar/sahel-font</code>
+</article><article class="card" data-search="vazirmatn rastikerdar/vazirmatn vazirmatn is a persian/arabic font — وزیرمتن، فونت فارسی/عربی محبوب وب. وزیرمتن؛ فونت فارسی/عربی محبوب وب. fonts &amp; typography فونت و تایپوگرافی">
+<a class="card-name" href="https://github.com/rastikerdar/vazirmatn" target="_blank" rel="noopener">Vazirmatn</a>
+<span class="stars" title="GitHub stars at launch">★ 3,381</span>
+<p>وزیرمتن؛ فونت فارسی/عربی محبوب وب.</p>
+<p class="en" dir="ltr">Vazirmatn is a Persian/Arabic font — وزیرمتن، فونت فارسی/عربی محبوب وب.</p>
+<code dir="ltr">rastikerdar/vazirmatn</code>
+</article></div></section><section id="date-calendar-jalali" class="cat"><h2>📅 تاریخ و تقویم جلالی <span class="en-title" dir="ltr">Date &amp; Calendar (Jalali)</span> <span class="count">6</span></h2><div class="grid"><article class="card" data-search="date-fns-jalali date-fns-jalali/date-fns-jalali modern javascript date utility library for the jalali calendar. کتابخانه‌ی مدرن ابزار تاریخ جاوااسکریپت برای تقویم جلالی. date &amp; calendar (jalali) تاریخ و تقویم جلالی">
+<a class="card-name" href="https://github.com/date-fns-jalali/date-fns-jalali" target="_blank" rel="noopener">date-fns-jalali</a>
+<span class="stars" title="GitHub stars at launch">★ 182</span>
+<p>کتابخانه‌ی مدرن ابزار تاریخ جاوااسکریپت برای تقویم جلالی.</p>
+<p class="en" dir="ltr">Modern JavaScript date utility library for the Jalali calendar.</p>
+<code dir="ltr">date-fns-jalali/date-fns-jalali</code>
+</article><article class="card" data-search="jalaali-js jalaali/jalaali-js javascript functions for converting jalaali and gregorian calendar systems to each other. توابع جاوااسکریپت برای تبدیل دوطرفه‌ی تقویم جلالی و میلادی. date &amp; calendar (jalali) تاریخ و تقویم جلالی">
+<a class="card-name" href="https://github.com/jalaali/jalaali-js" target="_blank" rel="noopener">jalaali-js</a>
+<span class="stars" title="GitHub stars at launch">★ 369</span>
+<p>توابع جاوااسکریپت برای تبدیل دوطرفه‌ی تقویم جلالی و میلادی.</p>
+<p class="en" dir="ltr">JavaScript functions for converting Jalaali and Gregorian calendar systems to each other.</p>
+<code dir="ltr">jalaali/jalaali-js</code>
+</article><article class="card" data-search="jdatetime slashmili/jdatetime jalali calendar binding for python, based on python&#x27;s datetime module. پیوند تقویم جلالی برای پایتون، بر پایه‌ی ماژول datetime. date &amp; calendar (jalali) تاریخ و تقویم جلالی">
+<a class="card-name" href="https://github.com/slashmili/jdatetime" target="_blank" rel="noopener">jdatetime</a>
+<span class="stars" title="GitHub stars at launch">★ 399</span>
+<p>پیوند تقویم جلالی برای پایتون، بر پایه‌ی ماژول datetime.</p>
+<p class="en" dir="ltr">Jalali calendar binding for Python, based on Python&#x27;s datetime module.</p>
+<code dir="ltr">slashmili/jdatetime</code>
+</article><article class="card" data-search="moment-jalaali jalaali/moment-jalaali a jalaali (jalali, persian, khorshidi, shamsi) calendar plugin for moment.js. افزونه‌ی تقویم جلالی (شمسی/خورشیدی) برای moment.js. date &amp; calendar (jalali) تاریخ و تقویم جلالی">
+<a class="card-name" href="https://github.com/jalaali/moment-jalaali" target="_blank" rel="noopener">moment-jalaali</a>
+<span class="stars" title="GitHub stars at launch">★ 976</span>
+<p>افزونه‌ی تقویم جلالی (شمسی/خورشیدی) برای moment.js.</p>
+<p class="en" dir="ltr">A Jalaali (Jalali, Persian, Khorshidi, Shamsi) calendar plugin for moment.js.</p>
+<code dir="ltr">jalaali/moment-jalaali</code>
+</article><article class="card" data-search="persiantools majiidd/persiantools jalali (shamsi/persian) date and datetime with persian digits and character utilities. تاریخ و زمان جلالی با ارقام فارسی و ابزارهای نویسه‌ای. date &amp; calendar (jalali) تاریخ و تقویم جلالی">
+<a class="card-name" href="https://github.com/majiidd/persiantools" target="_blank" rel="noopener">persiantools</a>
+<span class="stars" title="GitHub stars at launch">★ 227</span>
+<p>تاریخ و زمان جلالی با ارقام فارسی و ابزارهای نویسه‌ای.</p>
+<p class="en" dir="ltr">Jalali (Shamsi/Persian) date and datetime with Persian digits and character utilities.</p>
+<code dir="ltr">majiidd/persiantools</code>
+</article><article class="card" data-search="verta hekmatinasser/verta convert gregorian dates to shamsi for laravel, work with jalali dates, and validate them. تبدیل تاریخ میلادی به شمسی برای لاراول، کار با تاریخ جلالی و اعتبارسنجی آن. date &amp; calendar (jalali) تاریخ و تقویم جلالی">
+<a class="card-name" href="https://github.com/hekmatinasser/verta" target="_blank" rel="noopener">verta</a>
+<span class="stars" title="GitHub stars at launch">★ 665</span>
+<p>تبدیل تاریخ میلادی به شمسی برای لاراول، کار با تاریخ جلالی و اعتبارسنجی آن.</p>
+<p class="en" dir="ltr">Convert Gregorian dates to Shamsi for Laravel, work with Jalali dates, and validate them.</p>
+<code dir="ltr">hekmatinasser/verta</code>
+</article></div></section><section id="text-nlp" class="cat"><h2>🧠 متن و پردازش زبان طبیعی <span class="en-title" dir="ltr">Text &amp; NLP</span> <span class="count">6</span></h2><div class="grid"><article class="card" data-search="awesome-persian-nlp-ir mhbashari/awesome-persian-nlp-ir curated list of persian natural language processing and information retrieval tools and resources. فهرست گزیده‌ی ابزارها و منابع پردازش زبان طبیعی و بازیابی اطلاعات فارسی. text &amp; nlp متن و پردازش زبان طبیعی">
+<a class="card-name" href="https://github.com/mhbashari/awesome-persian-nlp-ir" target="_blank" rel="noopener">awesome-persian-nlp-ir</a>
+<span class="stars" title="GitHub stars at launch">★ 773</span>
+<p>فهرست گزیده‌ی ابزارها و منابع پردازش زبان طبیعی و بازیابی اطلاعات فارسی.</p>
+<p class="en" dir="ltr">Curated list of Persian natural language processing and information retrieval tools and resources.</p>
+<code dir="ltr">mhbashari/awesome-persian-nlp-ir</code>
+</article><article class="card" data-search="dadmatools dadmatech/dadmatools persian nlp tools developed by dadmatech. ابزارهای پردازش زبان طبیعی فارسی از دادماتک. text &amp; nlp متن و پردازش زبان طبیعی">
+<a class="card-name" href="https://github.com/Dadmatech/DadmaTools" target="_blank" rel="noopener">DadmaTools</a>
+<span class="stars" title="GitHub stars at launch">★ 216</span>
+<p>ابزارهای پردازش زبان طبیعی فارسی از دادماتک.</p>
+<p class="en" dir="ltr">Persian NLP tools developed by Dadmatech.</p>
+<code dir="ltr">Dadmatech/DadmaTools</code>
+</article><article class="card" data-search="hazm roshan-research/hazm persian nlp toolkit — normalization, tokenization, stemming, pos tagging, and more. جعبه‌ابزار پردازش زبان طبیعی فارسی؛ نرمال‌سازی، توکن‌سازی، ریشه‌یابی، برچسب‌گذاری و بیشتر. text &amp; nlp متن و پردازش زبان طبیعی">
+<a class="card-name" href="https://github.com/roshan-research/hazm" target="_blank" rel="noopener">Hazm</a>
+<span class="stars" title="GitHub stars at launch">★ 1,442</span>
+<p>جعبه‌ابزار پردازش زبان طبیعی فارسی؛ نرمال‌سازی، توکن‌سازی، ریشه‌یابی، برچسب‌گذاری و بیشتر.</p>
+<p class="en" dir="ltr">Persian NLP toolkit — normalization, tokenization, stemming, POS tagging, and more.</p>
+<code dir="ltr">roshan-research/hazm</code>
+</article><article class="card" data-search="hezar hezarai/hezar the all-in-one ai library for persian, supporting a wide variety of tasks and modalities. کتابخانه‌ی همه‌کاره‌ی هوش مصنوعی برای فارسی، با پشتیبانی از وظایف و مدالیته‌های گوناگون. text &amp; nlp متن و پردازش زبان طبیعی">
+<a class="card-name" href="https://github.com/hezarai/hezar" target="_blank" rel="noopener">Hezar</a>
+<span class="stars" title="GitHub stars at launch">★ 1,021</span>
+<p>کتابخانه‌ی همه‌کاره‌ی هوش مصنوعی برای فارسی، با پشتیبانی از وظایف و مدالیته‌های گوناگون.</p>
+<p class="en" dir="ltr">The all-in-one AI library for Persian, supporting a wide variety of tasks and modalities.</p>
+<code dir="ltr">hezarai/hezar</code>
+</article><article class="card" data-search="parsbert hooshvare/parsbert transformer-based model for persian language understanding. مدل مبتنی بر ترنسفورمر برای درک زبان فارسی. text &amp; nlp متن و پردازش زبان طبیعی">
+<a class="card-name" href="https://github.com/hooshvare/parsbert" target="_blank" rel="noopener">ParsBERT</a>
+<span class="stars" title="GitHub stars at launch">★ 436</span>
+<p>مدل مبتنی بر ترنسفورمر برای درک زبان فارسی.</p>
+<p class="en" dir="ltr">Transformer-based model for Persian language understanding.</p>
+<code dir="ltr">hooshvare/parsbert</code>
+</article><article class="card" data-search="personal-markdown-library beig-rules/personal-markdown-library local-first markdown library with explainable persian/english search and a zero-dependency windows exe. کتابخانه‌ی مارک‌داون محلی‌محور با جست‌وجوی توضیح‌پذیر فارسی/انگلیسی و فایل اجرایی ویندوز بدون وابستگی. text &amp; nlp متن و پردازش زبان طبیعی">
+<a class="card-name" href="https://github.com/Beig-Rules/Personal-Markdown-Library" target="_blank" rel="noopener">Personal-Markdown-Library</a>
+<span class="stars" title="GitHub stars at launch">★ 0</span>
+<p>کتابخانه‌ی مارک‌داون محلی‌محور با جست‌وجوی توضیح‌پذیر فارسی/انگلیسی و فایل اجرایی ویندوز بدون وابستگی.</p>
+<p class="en" dir="ltr">Local-first Markdown library with explainable Persian/English search and a zero-dependency Windows exe.</p>
+<code dir="ltr">Beig-Rules/Personal-Markdown-Library</code>
+</article></div></section><section id="telegram-bots" class="cat"><h2>✈️ ربات‌های تلگرام <span class="en-title" dir="ltr">Telegram Bots</span> <span class="count">4</span></h2><div class="grid"><article class="card" data-search="telegram-bot (fa/en admin panel) developeramira/telegram-bot bilingual (fa/en) telegram bot admin panel on cloudflare workers + kv + hono + tailwind. پنل مدیریت ربات تلگرام دوزبانه (فارسی/انگلیسی) روی cloudflare workers. telegram bots ربات‌های تلگرام">
+<a class="card-name" href="https://github.com/developerAmira/telegram-bot" target="_blank" rel="noopener">telegram-bot (FA/EN admin panel)</a>
+<span class="stars" title="GitHub stars at launch">★ 274</span>
+<p>پنل مدیریت ربات تلگرام دوزبانه (فارسی/انگلیسی) روی Cloudflare Workers.</p>
+<p class="en" dir="ltr">Bilingual (FA/EN) Telegram bot admin panel on Cloudflare Workers + KV + Hono + Tailwind.</p>
+<code dir="ltr">developerAmira/telegram-bot</code>
+</article><article class="card" data-search="news-channel-bot mohsen-niksirat/news-channel-bot turn rss news feeds into ai-written persian posts for your telegram channel, with a review queue. تبدیل خوراک‌های rss به پست‌های فارسی نوشته‌شده با هوش مصنوعی برای کانال تلگرام، با صف بازبینی. telegram bots ربات‌های تلگرام">
+<a class="card-name" href="https://github.com/mohsen-niksirat/News-Channel-Bot" target="_blank" rel="noopener">News-Channel-Bot</a>
+<span class="stars" title="GitHub stars at launch">★ 3</span>
+<p>تبدیل خوراک‌های RSS به پست‌های فارسی نوشته‌شده با هوش مصنوعی برای کانال تلگرام، با صف بازبینی.</p>
+<p class="en" dir="ltr">Turn RSS news feeds into AI-written Persian posts for your Telegram channel, with a review queue.</p>
+<code dir="ltr">mohsen-niksirat/News-Channel-Bot</code>
+</article><article class="card" data-search="poembot ixabolfazl/poembot automatically fetches and shares persian poems from ganjoor to a telegram channel. دریافت و انتشار خودکار شعر فارسی از گنجور در کانال تلگرام. telegram bots ربات‌های تلگرام">
+<a class="card-name" href="https://github.com/ixabolfazl/poembot" target="_blank" rel="noopener">poembot</a>
+<span class="stars" title="GitHub stars at launch">★ 26</span>
+<p>دریافت و انتشار خودکار شعر فارسی از گنجور در کانال تلگرام.</p>
+<p class="en" dir="ltr">Automatically fetches and shares Persian poems from Ganjoor to a Telegram channel.</p>
+<code dir="ltr">ixabolfazl/poembot</code>
+</article><article class="card" data-search="telegram-persian-calendar-picker cs-astronaut/telegram-persian-calendar-picker telegram bot component for jalali calendar date selection, with holiday indicators and month navigation. جزء ربات تلگرام برای انتخاب تاریخ جلالی، با نشان تعطیلات و پیمایش ماه‌ها. telegram bots ربات‌های تلگرام">
+<a class="card-name" href="https://github.com/CS-Astronaut/Telegram-Persian-Calendar-Picker" target="_blank" rel="noopener">Telegram-Persian-Calendar-Picker</a>
+<span class="stars" title="GitHub stars at launch">★ 4</span>
+<p>جزء ربات تلگرام برای انتخاب تاریخ جلالی، با نشان تعطیلات و پیمایش ماه‌ها.</p>
+<p class="en" dir="ltr">Telegram bot component for Jalali calendar date selection, with holiday indicators and month navigation.</p>
+<code dir="ltr">CS-Astronaut/Telegram-Persian-Calendar-Picker</code>
+</article></div></section><section id="wordpress" class="cat"><h2>🌐 وردپرس <span class="en-title" dir="ltr">WordPress</span> <span class="count">4</span></h2><div class="grid"><article class="card" data-search="arabic-to-latin khusamalfas/arabic-to-latin arabic, persian, and urdu slugs and permalinks in latin letters for wordpress and woocommerce. نامک و پیوند یکتای لاتین برای عربی، فارسی و اردو در وردپرس و ووکامرس. wordpress وردپرس">
+<a class="card-name" href="https://github.com/khusamalfas/Arabic-to-latin" target="_blank" rel="noopener">Arabic-to-latin</a>
+<span class="stars" title="GitHub stars at launch">★ 18</span>
+<p>نامک و پیوند یکتای لاتین برای عربی، فارسی و اردو در وردپرس و ووکامرس.</p>
+<p class="en" dir="ltr">Arabic, Persian, and Urdu slugs and permalinks in Latin letters for WordPress and WooCommerce.</p>
+<code dir="ltr">khusamalfas/Arabic-to-latin</code>
+</article><article class="card" data-search="fold dedidata/fold advanced responsive wordpress theme: multi-color, lightweight, and extendable. قالب وردپرس واکنش‌گرای پیشرفته؛ چندرنگ، سبک و توسعه‌پذیر. wordpress وردپرس">
+<a class="card-name" href="https://github.com/DediData/fold" target="_blank" rel="noopener">Fold</a>
+<span class="stars" title="GitHub stars at launch">★ 103</span>
+<p>قالب وردپرس واکنش‌گرای پیشرفته؛ چندرنگ، سبک و توسعه‌پذیر.</p>
+<p class="en" dir="ltr">Advanced responsive WordPress theme: multi-color, lightweight, and extendable.</p>
+<code dir="ltr">DediData/fold</code>
+</article><article class="card" data-search="parsigate wordpress-parsi/parsigate banking gateways for woocommerce and persian wordpress. درگاه‌های بانکی برای ووکامرس و وردپرس فارسی. wordpress وردپرس">
+<a class="card-name" href="https://github.com/wordpress-parsi/parsigate" target="_blank" rel="noopener">parsigate</a>
+<span class="stars" title="GitHub stars at launch">★ 9</span>
+<p>درگاه‌های بانکی برای ووکامرس و وردپرس فارسی.</p>
+<p class="en" dir="ltr">Banking gateways for WooCommerce and Persian WordPress.</p>
+<code dir="ltr">wordpress-parsi/parsigate</code>
+</article><article class="card" data-search="wp-parsidate wordpress-parsi/wp-parsidate integrates the solar hijri (persian) calendar into wordpress. یکپارچه‌سازی تقویم هجری شمسی (فارسی) در وردپرس. wordpress وردپرس">
+<a class="card-name" href="https://github.com/wordpress-parsi/wp-parsidate" target="_blank" rel="noopener">wp-parsidate</a>
+<span class="stars" title="GitHub stars at launch">★ 86</span>
+<p>یکپارچه‌سازی تقویم هجری شمسی (فارسی) در وردپرس.</p>
+<p class="en" dir="ltr">Integrates the Solar Hijri (Persian) calendar into WordPress.</p>
+<code dir="ltr">wordpress-parsi/wp-parsidate</code>
+</article></div></section><section id="datasets" class="cat"><h2>🗄️ داده‌مجموعه‌ها <span class="en-title" dir="ltr">Datasets</span> <span class="count">5</span></h2><div class="grid"><article class="card" data-search="awesome-iran-opendata alirezach/awesome-iran-opendata websites that share data and datasets about iran, for journalists and researchers. وب‌سایت‌های اشتراک داده و داده‌مجموعه درباره‌ی ایران، برای روزنامه‌نگاران و پژوهشگران. datasets داده‌مجموعه‌ها">
+<a class="card-name" href="https://github.com/alirezach/awesome-iran-opendata" target="_blank" rel="noopener">awesome-iran-opendata</a>
+<span class="stars" title="GitHub stars at launch">★ 77</span>
+<p>وب‌سایت‌های اشتراک داده و داده‌مجموعه درباره‌ی ایران، برای روزنامه‌نگاران و پژوهشگران.</p>
+<p class="en" dir="ltr">Websites that share data and datasets about Iran, for journalists and researchers.</p>
+<code dir="ltr">alirezach/awesome-iran-opendata</code>
+</article><article class="card" data-search="awesome-iran-datasets megooneh/awesome-iran-datasets iranian/persian datasets — دیتاست‌های فارسی و ایرانی. داده‌مجموعه‌های فارسی و ایرانی. datasets داده‌مجموعه‌ها">
+<a class="card-name" href="https://github.com/MEgooneh/awesome-Iran-datasets" target="_blank" rel="noopener">awesome-Iran-datasets</a>
+<span class="stars" title="GitHub stars at launch">★ 185</span>
+<p>داده‌مجموعه‌های فارسی و ایرانی.</p>
+<p class="en" dir="ltr">Iranian/Persian datasets — دیتاست‌های فارسی و ایرانی.</p>
+<code dir="ltr">MEgooneh/awesome-Iran-datasets</code>
+</article><article class="card" data-search="iran-market-data beig-rules/iran-market-data daily open dataset of iran car reference prices (json + csv), updated every day. داده‌مجموعه‌ی باز روزانه‌ی قیمت مرجع خودرو در ایران (json و csv)، به‌روزشونده در هر روز. datasets داده‌مجموعه‌ها">
+<a class="card-name" href="https://github.com/Beig-Rules/iran-market-data" target="_blank" rel="noopener">iran-market-data</a>
+<span class="stars" title="GitHub stars at launch">★ 0</span>
+<p>داده‌مجموعه‌ی باز روزانه‌ی قیمت مرجع خودرو در ایران (JSON و CSV)، به‌روزشونده در هر روز.</p>
+<p class="en" dir="ltr">Daily open dataset of Iran car reference prices (JSON + CSV), updated every day.</p>
+<code dir="ltr">Beig-Rules/iran-market-data</code>
+</article><article class="card" data-search="persianqa sajjjadayobi/persianqa persian (farsi) question-answering dataset, with models. داده‌مجموعه‌ی پرسش‌وپاسخ فارسی، به‌همراه مدل‌ها. datasets داده‌مجموعه‌ها">
+<a class="card-name" href="https://github.com/sajjjadayobi/PersianQA" target="_blank" rel="noopener">PersianQA</a>
+<span class="stars" title="GitHub stars at launch">★ 218</span>
+<p>داده‌مجموعه‌ی پرسش‌وپاسخ فارسی، به‌همراه مدل‌ها.</p>
+<p class="en" dir="ltr">Persian (Farsi) question-answering dataset, with models.</p>
+<code dir="ltr">sajjjadayobi/PersianQA</code>
+</article><article class="card" data-search="persian-swear-words amirshnll/persian-swear-words persian swear-word dataset you can use in production to filter unwanted content. داده‌مجموعه‌ی کلمات نامناسب فارسی برای پالایش محتوای ناخواسته در محیط تولید. datasets داده‌مجموعه‌ها">
+<a class="card-name" href="https://github.com/amirshnll/Persian-Swear-Words" target="_blank" rel="noopener">Persian-Swear-Words</a>
+<span class="stars" title="GitHub stars at launch">★ 317</span>
+<p>داده‌مجموعه‌ی کلمات نامناسب فارسی برای پالایش محتوای ناخواسته در محیط تولید.</p>
+<p class="en" dir="ltr">Persian swear-word dataset you can use in production to filter unwanted content.</p>
+<code dir="ltr">amirshnll/Persian-Swear-Words</code>
+</article></div></section><section id="learning-resources" class="cat"><h2>📚 منابع یادگیری <span class="en-title" dir="ltr">Learning Resources</span> <span class="count">4</span></h2><div class="grid"><article class="card" data-search="c# 12 in a nutshell (persian) hheydarian/csharp-12-in-a-nutshell-persian persian translation of “c# 12 in a nutshell: the definitive reference” by joseph albahari. ترجمه‌ی فارسی کتاب «c# 12 in a nutshell» اثر جوزف آلباهاری. learning resources منابع یادگیری">
+<a class="card-name" href="https://github.com/hheydarian/csharp-12-in-a-nutshell-persian" target="_blank" rel="noopener">C# 12 in a Nutshell (Persian)</a>
+<span class="stars" title="GitHub stars at launch">★ 142</span>
+<p>ترجمه‌ی فارسی کتاب «C# 12 in a Nutshell» اثر جوزف آلباهاری.</p>
+<p class="en" dir="ltr">Persian translation of “C# 12 in a Nutshell: The Definitive Reference” by Joseph Albahari.</p>
+<code dir="ltr">hheydarian/csharp-12-in-a-nutshell-persian</code>
+</article><article class="card" data-search="free-resources barnamenevisi/free-resources archive of free programming-learning resources in persian — everyone should be able to learn to code. آرشیو منابع رایگان آموزش برنامه‌نویسی به زبان فارسی؛ هر کسی باید بتواند برنامه‌نویسی یاد بگیرد. learning resources منابع یادگیری">
+<a class="card-name" href="https://github.com/barnamenevisi/free-resources" target="_blank" rel="noopener">free-resources</a>
+<span class="stars" title="GitHub stars at launch">★ 1,310</span>
+<p>آرشیو منابع رایگان آموزش برنامه‌نویسی به زبان فارسی؛ هر کسی باید بتواند برنامه‌نویسی یاد بگیرد.</p>
+<p class="en" dir="ltr">Archive of free programming-learning resources in Persian — everyone should be able to learn to code.</p>
+<code dir="ltr">barnamenevisi/free-resources</code>
+</article><article class="card" data-search="python in persian saeiddrv/pythonpersiantutorial open-source online book offering a comprehensive python tutorial in persian. کتاب آنلاین متن‌باز با آموزش جامع پایتون به زبان فارسی. learning resources منابع یادگیری">
+<a class="card-name" href="https://github.com/saeiddrv/PythonPersianTutorial" target="_blank" rel="noopener">Python in Persian</a>
+<span class="stars" title="GitHub stars at launch">★ 372</span>
+<p>کتاب آنلاین متن‌باز با آموزش جامع پایتون به زبان فارسی.</p>
+<p class="en" dir="ltr">Open-source online book offering a comprehensive Python tutorial in Persian.</p>
+<code dir="ltr">saeiddrv/PythonPersianTutorial</code>
+</article><article class="card" data-search="the rust programming language (persian) mortalsyndrome/rust-persian-book comprehensive persian edition of the rust programming language book. نسخه‌ی جامع فارسی کتاب آموزش زبان برنامه‌نویسی rust. learning resources منابع یادگیری">
+<a class="card-name" href="https://github.com/MortalSyndrome/rust-persian-book" target="_blank" rel="noopener">The Rust Programming Language (Persian)</a>
+<span class="stars" title="GitHub stars at launch">★ 11</span>
+<p>نسخه‌ی جامع فارسی کتاب آموزش زبان برنامه‌نویسی Rust.</p>
+<p class="en" dir="ltr">Comprehensive Persian edition of The Rust Programming Language book.</p>
+<code dir="ltr">MortalSyndrome/rust-persian-book</code>
+</article></div></section>
+<p id="noresult" class="hidden">چیزی پیدا نشد؛ عبارت دیگری امتحان کنید. 🌱</p>
+<footer>
+<p>ساخته‌شده با ❤️ برای جامعه‌ی توسعه‌دهندگان فارسی‌زبان · <a href="https://github.com/Beig-Rules/awesome-persian-dev-tools">github.com/Beig-Rules/awesome-persian-dev-tools</a></p>
+<p>ابزاری جا افتاده؟ <a href="https://github.com/Beig-Rules/awesome-persian-dev-tools/blob/main/CONTRIBUTING.md">راهنمای مشارکت</a> را ببینید و Pull Request بفرستید.</p>
+</footer>
+</div>
+<script>
+var q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('.card')),cats=[].slice.call(document.querySelectorAll('.cat')),nr=document.getElementById('noresult');
+function norm(s){return s.toLowerCase().replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)})}
+q.addEventListener('input',function(){var v=norm(q.value.trim()),visible=0;
+cards.forEach(function(c){var hit=!v||norm(c.getAttribute('data-search')).indexOf(v)>-1;c.classList.toggle('hidden',!hit);if(hit)visible++});
+cats.forEach(function(s){s.classList.toggle('hidden',!s.querySelector('.card:not(.hidden)'))});
+nr.classList.toggle('hidden',visible>0);});
+</script>
+</body>
+</html>
