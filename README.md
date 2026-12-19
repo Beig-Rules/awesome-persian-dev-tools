@@ -30,6 +30,8 @@ _عامل‌های هوش مصنوعی و راست‌به‌چپ_
 - [rtl-for-vs-code-agents](https://github.com/GuyRonnen/rtl-for-vs-code-agents) - Native-like RTL support for VS Code AI agents (e.g. GitHub Copilot) with proper LTR code-block formatting.
 - [RtlTerminal](https://github.com/mirbehnam/RtlTerminal) - Open-source Windows Terminal alternative built on ConPTY, made for AI agents and RTL text.
 
+- [awesome-rattle](https://github.com/Beig-Rules/awesome-rattle) - Rattle programming language guide: Anthropic's verified language, contracts, AnTT proofs, tutorial & examples in English + Persian (آموزش زبان برنامه‌نویسی رتل).
+
 ## Fonts & Typography
 
 _فونت و تایپوگرافی_
